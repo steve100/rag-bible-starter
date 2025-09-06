@@ -1,0 +1,24 @@
+# Core utilities
+requests>=2.31.0
+tqdm>=4.66.0
+numpy>=1.26.0
+
+# Vector database
+faiss-cpu>=1.7.4
+
+# Embeddings (local option)
+sentence-transformers>=2.6.1
+
+# OpenAI API (optional, for embeddings/LLM if enabled)
+openai>=1.40.0
+
+# Tokenization (used in estimate_tokens.py)
+tiktoken>=0.7.0
+
+# API server (FastAPI + Uvicorn)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+huggingface_hub[hf_xet]>=0.24.0
+
+#buildpericopes
+pdfplumber>=0.11.0

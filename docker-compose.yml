@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  rag-bible:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./.rag_cache:/app/.rag_cache
+    environment:
+      # Uncomment if you want OpenAI features
+      # OPENAI_API_KEY: "sk-yourkey"
+      # RAG_OPENAI_EMB: "1"
+      RAG_WINDOW: "4"
+      RAG_STRIDE: "3"
